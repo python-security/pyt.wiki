@@ -1,3 +1,5 @@
+Master Thesis which this project is based on: [PyT - A Static Analysis Tool for Detecting Security Vulnerabilities in Python Web Applications](http://projekter.aau.dk/projekter/files/239563289/final.pdf)
+
 [Schwarzbach static analysis notes](http://lara.epfl.ch/w/_media/sav08:schwartzbach.pdf)
 
 
